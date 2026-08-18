@@ -15,6 +15,7 @@ body {
     max-width: fit-content;
 
     label {
+        
         span {
             display: block;
             margin-bottom: 8px;
