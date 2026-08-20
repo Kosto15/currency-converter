@@ -1,35 +1,126 @@
-body {
-    font-family: serif;
-    background-color: #f1f1f1;
+ul{
+    padding: 0;
     margin: 0;
-    padding: 20px;
 }
 
-.converter {
+.wrapper{
+    max-width: 600px;
+    padding: 50px 20px;
+    border: 1px solid rgb(238, 226, 226);
+    height: auto;
+}
+
+.many__block{
     display: flex;
-    gap: 16px;
-    margin-bottom: 16px;
-    padding: 32px;
-    background: #fff;
-    border-radius: 16px;
-    max-width: fit-content;
+    justify-content: space-between;
+    align-items: center;
+}
 
-    label {
-        
-        span {
-            display: block;
-            margin-bottom: 8px;
-            font-size: 12px;
-            color: #5d5d5d;
+.country__flag__block{
+
+    ul{
+        li{
+            list-style-type: none;
+            margin-top: 30px;
+            font-size: 20px;
+
+            &:first-child{
+                margin: 0;
+                opacity: 0.7;
+                font-size: 16px;
+            }
         }
-
-        input {
-            padding: 8px 24px;
-            font-size: 15px;
-            border-radius: 8px;
-            border: 1px solid #ccc;
-        }
-
     }
 }
 
+.buy-sell_block{
+    display: flex;
+    gap: 100px;
+    
+    ul{
+        li{
+            font-size: 20px;
+            list-style-type: none;
+            margin-top: 30px;
+
+            &:first-child{
+                margin: 0;
+                opacity: 0.7;
+                font-size: 16px;
+            }
+        }
+    }
+}
+
+.currencyExchange__select{
+    position: relative;
+}
+
+.currencyExchange__selected-item{
+  cursor:pointer;
+  max-width: 200px;
+  border:1px solid #f1f1f1;
+  padding: 12px 24px;
+  
+
+ &:focus{
+    border-color: aquamarine;
+ }  
+}
+
+.select__items-open{
+    display: block;
+}
+
+.select__items-close{
+    display: none;
+}
+
+.active__item{
+    background-color:rgb(187, 236, 236);
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.currencyExchange__select_items{
+    z-index: 10;
+    position: absolute;
+    padding: 10px;
+    border:1px solid #f1f1f1;
+    width: 100%;
+    background-color:#fff;
+
+    .currencyExchange__select__item{
+        padding: 8px;
+        border-bottom: none;
+
+        &:hover{
+            background-color:rgb(187, 236, 236);
+            cursor: pointer;
+            border-radius: 10px;
+        }
+    }
+}
+
+.currencyExchange{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+
+    .currencyExchange__item{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        .currencyExchange_title{
+            font-size: 17px;
+            display: flex;
+            justify-content: center;
+            opacity: 0.7;
+        }
+    }
+}
+
+input{
+    padding: 12px 24px;
+}

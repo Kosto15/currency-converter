@@ -1,22 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Currency Converter</h1>
-    <div class="converter">
-        <label>
-            <span>AMD</span>
-            <input type="text" id="amd" placeholder="AMD">
-        </label>
-        <label>
-            <span>USD</span>
-            <input type="text" id="usd" placeholder="USD">   
-        </label>
+    <div class="wrapper">
+        <div class="many__block">
+            <div class="country__flag__block">
+                <ul>
+                    <li class="nominal__text">Nominal</li>
+                    <li><img src="" alt="">USD</li>
+                    <li><img src="" alt="">EUR</li>
+                    <li><img src="" alt="">RUB</li>
+                </ul>
+            </div>
+            <div class="buy-sell_block">
+                <ul>
+                    <li class="buy__text">Buy</li>
+                    <li>380</li>
+                    <li>444</li>
+                    <li>4.51</li>
+                </ul>
+                <ul>
+                    <li class="sell_text">Sell</li>
+                    <li>385</li>
+                    <li>455.5</li>
+                    <li>4.8</li>
+                </ul>
+
+            </div>
+        </div>
+
+        <div class="currencyExchange">
+            <div class="currencyExchange__item">
+                <div class="currencyExchange_title">Have</div>
+                <div class="currencyExchange__select">
+                    <div data-exchange class="currencyExchange__selected-item">AMD</div>
+                    <div class="currencyExchange__select_items select__items-close">
+                        <div data-exchange-item class="currencyExchange__select__item">USD</div>
+                        <div data-exchange-item class="currencyExchange__select__item">EUR</div>
+                        <div data-exchange-item class="currencyExchange__select__item">RUB</div>
+                        <div data-exchange-item class="currencyExchange__select__item active__item">AMD</div>   
+                    </div>
+                </div>
+                <input type="text" id="exchangeInput">
+            </div>
+
+             <div class="currencyExchange__item">
+                <div class="currencyExchange_title">Want</div>
+                <div  class="currencyExchange__select">
+                    <div data-exchangeto  class="currencyExchange__selected-item">USD</div>
+                    <div class="currencyExchange__select_items select__items-close">
+                        <div data-exchangeTo-Item class="currencyExchange__select__item">EUR</div>
+                        <div data-exchangeTo-Item class="currencyExchange__select__item active__item">USD</div>
+                        <div data-exchangeTo-Item class="currencyExchange__select__item">RUB</div>
+                        <div data-exchangeTo-Item class="currencyExchange__select__item">AMD</div>
+                    </div>
+                </div>
+                <input type="text" id="exchangeToInput">
+            </div>
+        </div>
     </div>
     <script src="script.js"></script>
 </body>
